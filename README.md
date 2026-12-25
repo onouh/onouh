@@ -13,7 +13,7 @@ I work in C++, Python, Go, TypeScript and Java.
 
 ## Links
 
-- Portfolio: [website-one-rosy-53.vercel.app](https://website-one-rosy-53.vercel.app)
+- Portfolio: [onouh.vercel.app](https://onouh.vercel.app)
 - LinkedIn: [linkedin.com/in/onouh](https://www.linkedin.com/in/onouh)
 - Email: [onouh7@gmail.com](mailto:onouh7@gmail.com)
 
